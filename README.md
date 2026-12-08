@@ -12,6 +12,32 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy**|Van Bang Nguyen et.al.|[2612.11546](http://arxiv.org/abs/2612.11546)|null|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498](http://arxiv.org/abs/2612.11498)|null|
+|**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](http://arxiv.org/abs/2612.11255)|null|
+|**2026-12-07**|**GVF: XYT 3D Gaussian Video Field for Generic Video Representation and Real-Time Rendering**|Xuyang Tang et.al.|[2612.11094](http://arxiv.org/abs/2612.11094)|null|
+|**2026-12-07**|**VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting**|Yuru Xiao et.al.|[2612.10951](http://arxiv.org/abs/2612.10951)|null|
+|**2026-12-07**|**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**|Xuhang Chen et.al.|[2612.10940](http://arxiv.org/abs/2612.10940)|null|
+|**2026-12-07**|**DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion**|Shu Chen et.al.|[2612.10864](http://arxiv.org/abs/2612.10864)|null|
+|**2026-12-07**|**PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting**|Shu Chen et.al.|[2612.10824](http://arxiv.org/abs/2612.10824)|null|
+|**2026-12-07**|**SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting**|Yixiao Wang et.al.|[2612.10655](http://arxiv.org/abs/2612.10655)|null|
+|**2026-12-07**|**RoadSplat: Feed-forward Road Surface Reconstruction with Meshgrid Gaussian**|Dahang Huang et.al.|[2612.10383](http://arxiv.org/abs/2612.10383)|null|
+|**2026-12-07**|**OVSQA: No-Reference Quality Assessment for Novel View Synthesis via Hierarchical Object-View-Scene Modeling**|Jie Hao et.al.|[2612.10359](http://arxiv.org/abs/2612.10359)|null|
+|**2026-12-06**|**3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting**|Seungtae Nam et.al.|[2612.09874](http://arxiv.org/abs/2612.09874)|null|
+|**2026-12-06**|**CityLoop: Sandbox for Tool-Grounded Urban Navigation**|Gang Yang et.al.|[2612.09755](http://arxiv.org/abs/2612.09755)|null|
+|**2026-12-06**|**ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders**|Minh-Quan Viet Bui et.al.|[2612.09748](http://arxiv.org/abs/2612.09748)|null|
+|**2026-12-06**|**CryoSHARP: A Unified Gaussian Splatting Framework for Homogeneous and Heterogeneous Cryo-EM Reconstruction**|Dalal E. Aldossary et.al.|[2612.09739](http://arxiv.org/abs/2612.09739)|null|
+|**2026-12-06**|**From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding**|Renhe Zhang et.al.|[2612.09495](http://arxiv.org/abs/2612.09495)|null|
+|**2026-12-05**|**OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling**|Jason Toskov et.al.|[2612.09231](http://arxiv.org/abs/2612.09231)|null|
+|**2026-12-05**|**3DGS Compression Framework: A Tutorial for the curious**|Hamed Rezazadegan Tavakoli et.al.|[2612.09004](http://arxiv.org/abs/2612.09004)|null|
+|**2026-12-05**|**SplatStamp: Multi-View Visible Watermarking for Feed-Forward 3D Gaussian Splatting**|Jiamin Yao et.al.|[2612.08949](http://arxiv.org/abs/2612.08949)|null|
+|**2026-12-05**|**EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views**|Yue Wang et.al.|[2612.08858](http://arxiv.org/abs/2612.08858)|null|
+|**2026-12-05**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Ke Luo et.al.|[2612.08790](http://arxiv.org/abs/2612.08790)|null|
+|**2026-12-05**|**GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion**|Tanushree Banerjee et.al.|[2612.08438](http://arxiv.org/abs/2612.08438)|null|
+|**2026-12-04**|**A Video Diffusion Transformer as a Better Gaussian Atlas Generator Without Rendering Losses**|Shengting Cao et.al.|[2612.08303](http://arxiv.org/abs/2612.08303)|null|
+|**2026-12-04**|**Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction**|Lorenzo De Rebotti et.al.|[2612.08286](http://arxiv.org/abs/2612.08286)|null|
+|**2026-12-04**|**Anatomical Support in Sparse-View X-ray-to-CT Reconstruction: A Controlled Gaussian Splatting Study**|Dohyun Kweon et.al.|[2612.08175](http://arxiv.org/abs/2612.08175)|null|
+|**2026-12-03**|**DAH-GS: Degradation-Aware Hyperspectral Gaussian Splatting from Compressive Spectral Measurements**|Yuqiao He et.al.|[2612.08164](http://arxiv.org/abs/2612.08164)|null|
 |**2026-12-04**|**UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes**|Yuchen Xie et.al.|[2612.07585](http://arxiv.org/abs/2612.07585)|null|
 |**2026-12-04**|**DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze**|Xiangwei Shi et.al.|[2612.07516](http://arxiv.org/abs/2612.07516)|null|
 |**2026-12-04**|**GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback**|Minh-Quan Viet Bui et.al.|[2612.07225](http://arxiv.org/abs/2612.07225)|null|
@@ -30,7 +56,7 @@
 |**2026-12-03**|**MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting**|The Hiep Nguyen et.al.|[2612.05465](http://arxiv.org/abs/2612.05465)|null|
 |**2026-12-03**|**StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting**|Ye Wu et.al.|[2612.05243](http://arxiv.org/abs/2612.05243)|null|
 |**2026-12-03**|**Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis**|Jialiang Wang et.al.|[2612.04927](http://arxiv.org/abs/2612.04927)|null|
-|**2026-12-03**|**Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation**|Zhaorong Wang et.al.|[2612.04915](http://arxiv.org/abs/2612.04915)|null|
+|**2026-12-07**|**Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation**|Zhaorong Wang et.al.|[2612.04915](http://arxiv.org/abs/2612.04915)|null|
 |**2026-12-03**|**GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos**|Weiqi Zhang et.al.|[2612.04905](http://arxiv.org/abs/2612.04905)|null|
 |**2026-12-03**|**UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains**|Jimin Song et.al.|[2612.04822](http://arxiv.org/abs/2612.04822)|null|
 |**2026-12-02**|**4Sight: Feed-Forward 4D Reconstruction in the Dark**|Ruirui Lin et.al.|[2612.04715](http://arxiv.org/abs/2612.04715)|null|
