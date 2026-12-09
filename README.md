@@ -1,4 +1,4 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,6 +12,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|null|
+|**2026-12-08**|**TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation**|Wangze Xu et.al.|[2612.13194](http://arxiv.org/abs/2612.13194)|null|
+|**2026-12-08**|**GG4D: Geometry-Guided Dynamic Novel-View Synthesis**|Daeyeon Kim et.al.|[2612.12890](http://arxiv.org/abs/2612.12890)|null|
+|**2026-12-08**|**Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting**|Zijia Dai et.al.|[2612.12859](http://arxiv.org/abs/2612.12859)|null|
+|**2026-12-08**|**XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach**|Gottfried Hofmann et.al.|[2612.12850](http://arxiv.org/abs/2612.12850)|null|
+|**2026-12-08**|**GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting**|Dongwei Ye et.al.|[2612.12680](http://arxiv.org/abs/2612.12680)|null|
+|**2026-12-08**|**Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion**|Xihao Guo et.al.|[2612.12569](http://arxiv.org/abs/2612.12569)|null|
+|**2026-12-08**|**DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting**|Boyu He et.al.|[2612.12538](http://arxiv.org/abs/2612.12538)|null|
+|**2026-12-08**|**Grassmannian Splatting 2: A Needle Tracker Based on $\Gr(2,4)$ Geometric Rendering**|Shantanu Dave et.al.|[2612.12248](http://arxiv.org/abs/2612.12248)|null|
+|**2026-12-07**|**AGT: Amodal 4D Reconstruction from Obstructed Driving Videos**|Bodong Bi et.al.|[2612.12136](http://arxiv.org/abs/2612.12136)|null|
 |**2026-12-07**|**Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy**|Van Bang Nguyen et.al.|[2612.11546](http://arxiv.org/abs/2612.11546)|null|
 |**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498](http://arxiv.org/abs/2612.11498)|null|
 |**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](http://arxiv.org/abs/2612.11255)|null|
@@ -32,8 +42,8 @@
 |**2026-12-05**|**3DGS Compression Framework: A Tutorial for the curious**|Hamed Rezazadegan Tavakoli et.al.|[2612.09004](http://arxiv.org/abs/2612.09004)|null|
 |**2026-12-05**|**SplatStamp: Multi-View Visible Watermarking for Feed-Forward 3D Gaussian Splatting**|Jiamin Yao et.al.|[2612.08949](http://arxiv.org/abs/2612.08949)|null|
 |**2026-12-05**|**EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views**|Yue Wang et.al.|[2612.08858](http://arxiv.org/abs/2612.08858)|null|
-|**2026-12-05**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Ke Luo et.al.|[2612.08790](http://arxiv.org/abs/2612.08790)|null|
-|**2026-12-05**|**GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion**|Tanushree Banerjee et.al.|[2612.08438](http://arxiv.org/abs/2612.08438)|null|
+|**2026-12-08**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Ke Luo et.al.|[2612.08790](http://arxiv.org/abs/2612.08790)|null|
+|**2026-12-08**|**GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion**|Tanushree Banerjee et.al.|[2612.08438](http://arxiv.org/abs/2612.08438)|null|
 |**2026-12-04**|**A Video Diffusion Transformer as a Better Gaussian Atlas Generator Without Rendering Losses**|Shengting Cao et.al.|[2612.08303](http://arxiv.org/abs/2612.08303)|null|
 |**2026-12-04**|**Triangulation-Guided and Adaptive Matching for 3DGS Surface Reconstruction**|Lorenzo De Rebotti et.al.|[2612.08286](http://arxiv.org/abs/2612.08286)|null|
 |**2026-12-04**|**Anatomical Support in Sparse-View X-ray-to-CT Reconstruction: A Controlled Gaussian Splatting Study**|Dohyun Kweon et.al.|[2612.08175](http://arxiv.org/abs/2612.08175)|null|
@@ -44,7 +54,7 @@
 |**2026-12-04**|**3D gaussian splatting in construction - fundamentals and applications**|Niels Bartels et.al.|[2612.07166](http://arxiv.org/abs/2612.07166)|null|
 |**2026-12-04**|**A natural language interface for urban 3DGS scene representations using large language models**|Benjamin Kahl et.al.|[2612.07126](http://arxiv.org/abs/2612.07126)|null|
 |**2026-12-04**|**EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination**|Tianchen Deng et.al.|[2612.06921](http://arxiv.org/abs/2612.06921)|null|
-|**2026-12-04**|**Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam**|Dawoon Jeong et.al.|[2612.06914](http://arxiv.org/abs/2612.06914)|null|
+|**2026-12-08**|**Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam**|Dawoon Jeong et.al.|[2612.06914](http://arxiv.org/abs/2612.06914)|null|
 |**2026-12-04**|**StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference**|Haiyan Sun et.al.|[2612.06891](http://arxiv.org/abs/2612.06891)|null|
 |**2026-12-03**|**Chaos Gaussian splatting for forecasting high-dimensional chaotic maps**|Daniel Ortiz Valete et.al.|[2612.06645](http://arxiv.org/abs/2612.06645)|null|
 |**2026-12-03**|**GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting**|Shogo Sato et.al.|[2612.06543](http://arxiv.org/abs/2612.06543)|null|
@@ -3615,7 +3625,7 @@
 |**2023-08-08**|**3D Gaussian Splatting for Real-Time Radiance Field Rendering**|Bernhard Kerbl et.al.|[2308.04079](http://arxiv.org/abs/2308.04079)|**[link](https://github.com/graphdeco-inria/gaussian-splatting)**|
 |**2023-11-30**|**Control4D: Efficient 4D Portrait Editing with Text**|Ruizhi Shao et.al.|[2305.20082](http://arxiv.org/abs/2305.20082)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
