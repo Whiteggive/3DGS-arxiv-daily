@@ -2,18 +2,43 @@
 layout: default
 ---
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## 3DGS
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval**|Honggyu An et.al.|[2612.17335](http://arxiv.org/abs/2612.17335)|null|
+|**2026-12-10**|**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**|Junwei He et.al.|[2612.17181](http://arxiv.org/abs/2612.17181)|null|
+|**2026-12-10**|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis et.al.|[2612.16999](http://arxiv.org/abs/2612.16999)|null|
+|**2026-12-10**|**MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing**|Bainian Liu et.al.|[2612.16948](http://arxiv.org/abs/2612.16948)|null|
+|**2026-12-10**|**SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes**|Bingzhi Fan et.al.|[2612.16913](http://arxiv.org/abs/2612.16913)|null|
+|**2026-12-10**|**TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video**|Guoqing Zheng et.al.|[2612.16838](http://arxiv.org/abs/2612.16838)|null|
+|**2026-12-10**|**Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting**|Peiqi Wang et.al.|[2612.16687](http://arxiv.org/abs/2612.16687)|null|
+|**2026-12-10**|**LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction**|Kaiyu Guo et.al.|[2612.16541](http://arxiv.org/abs/2612.16541)|null|
+|**2026-12-10**|**WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors**|Zeyi Zheng et.al.|[2612.16406](http://arxiv.org/abs/2612.16406)|null|
+|**2026-12-10**|**SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images**|Hanhong Xu et.al.|[2612.16324](http://arxiv.org/abs/2612.16324)|null|
+|**2026-12-10**|**Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting**|Kyumin Kim et.al.|[2612.16209](http://arxiv.org/abs/2612.16209)|null|
+|**2026-12-10**|**AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose**|Tarik Reza Toha et.al.|[2612.15958](http://arxiv.org/abs/2612.15958)|null|
+|**2026-12-09**|**UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting**|Harish N Sathishchandra et.al.|[2612.15805](http://arxiv.org/abs/2612.15805)|null|
+|**2026-12-09**|**DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections**|Thomas Walker et.al.|[2612.15779](http://arxiv.org/abs/2612.15779)|null|
+|**2026-12-09**|**CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction**|Jisang Han et.al.|[2612.15486](http://arxiv.org/abs/2612.15486)|null|
+|**2026-12-09**|**Conformal Uncertainty Calibration for 3D Gaussian Splatting**|Melis Ocal et.al.|[2612.15426](http://arxiv.org/abs/2612.15426)|null|
+|**2026-12-09**|**Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time**|Samuel Li et.al.|[2612.15409](http://arxiv.org/abs/2612.15409)|null|
+|**2026-12-09**|**VolGauss: Learning Compact Gaussian Representations for Interactive Volume Visualization**|Yuxuan Wang et.al.|[2612.15337](http://arxiv.org/abs/2612.15337)|null|
+|**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Haoxuan Li et.al.|[2612.15179](http://arxiv.org/abs/2612.15179)|null|
+|**2026-12-09**|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li et.al.|[2612.15166](http://arxiv.org/abs/2612.15166)|null|
+|**2026-12-09**|**DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting**|Valerio Spagnoli et.al.|[2612.14840](http://arxiv.org/abs/2612.14840)|null|
+|**2026-12-09**|**PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation**|Zuan Gu et.al.|[2612.14645](http://arxiv.org/abs/2612.14645)|null|
+|**2026-12-09**|**Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos**|Jingrui Ye et.al.|[2612.14568](http://arxiv.org/abs/2612.14568)|null|
+|**2026-12-09**|**Beyond Vertex Interpolation: Mesh-Coupled Residual Appearance for Novel View Synthesis**|Jiaxiang Pan et.al.|[2612.14535](http://arxiv.org/abs/2612.14535)|null|
+|**2026-12-09**|**HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices**|Sewoong Park et.al.|[2612.14477](http://arxiv.org/abs/2612.14477)|null|
 |**2026-12-09**|**FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models**|Omar Alama et.al.|[2612.14271](http://arxiv.org/abs/2612.14271)|null|
 |**2026-12-09**|**PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars**|Zhaoxin Shi et.al.|[2612.14184](http://arxiv.org/abs/2612.14184)|null|
 |**2026-12-08**|**C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots**|Sumin Hu et.al.|[2612.13812](http://arxiv.org/abs/2612.13812)|null|
 |**2026-12-08**|**2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling**|Gaocheng Zhang et.al.|[2612.13794](http://arxiv.org/abs/2612.13794)|null|
-|**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|null|
+|**2026-12-09**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|null|
 |**2026-12-08**|**TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation**|Wangze Xu et.al.|[2612.13194](http://arxiv.org/abs/2612.13194)|null|
 |**2026-12-08**|**GG4D: Geometry-Guided Dynamic Novel-View Synthesis**|Daeyeon Kim et.al.|[2612.12890](http://arxiv.org/abs/2612.12890)|null|
 |**2026-12-08**|**Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting**|Zijia Dai et.al.|[2612.12859](http://arxiv.org/abs/2612.12859)|null|
