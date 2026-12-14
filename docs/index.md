@@ -2,13 +2,20 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## 3DGS
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures**|Fengyi Chen et.al.|[2612.18343](http://arxiv.org/abs/2612.18343)|null|
+|**2026-12-11**|**PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting**|Longzan Luo et.al.|[2612.18148](http://arxiv.org/abs/2612.18148)|null|
+|**2026-12-11**|**Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting**|Kaimin Liao et.al.|[2612.18122](http://arxiv.org/abs/2612.18122)|null|
+|**2026-12-11**|**3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction**|Janghyun Kim et.al.|[2612.18033](http://arxiv.org/abs/2612.18033)|null|
+|**2026-12-11**|**Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction**|Wentao Sun et.al.|[2612.17945](http://arxiv.org/abs/2612.17945)|null|
+|**2026-12-11**|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh et.al.|[2612.17894](http://arxiv.org/abs/2612.17894)|null|
+|**2026-12-11**|**Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting**|Mahmoud Chick Zaouali et.al.|[2612.17828](http://arxiv.org/abs/2612.17828)|null|
 |**2026-12-10**|**Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval**|Honggyu An et.al.|[2612.17335](http://arxiv.org/abs/2612.17335)|null|
 |**2026-12-10**|**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**|Junwei He et.al.|[2612.17181](http://arxiv.org/abs/2612.17181)|null|
 |**2026-12-10**|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis et.al.|[2612.16999](http://arxiv.org/abs/2612.16999)|null|
@@ -22,7 +29,7 @@ layout: default
 |**2026-12-10**|**Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting**|Kyumin Kim et.al.|[2612.16209](http://arxiv.org/abs/2612.16209)|null|
 |**2026-12-10**|**AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose**|Tarik Reza Toha et.al.|[2612.15958](http://arxiv.org/abs/2612.15958)|null|
 |**2026-12-09**|**UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting**|Harish N Sathishchandra et.al.|[2612.15805](http://arxiv.org/abs/2612.15805)|null|
-|**2026-12-09**|**DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections**|Thomas Walker et.al.|[2612.15779](http://arxiv.org/abs/2612.15779)|null|
+|**2026-12-11**|**DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections**|Thomas Walker et.al.|[2612.15779](http://arxiv.org/abs/2612.15779)|null|
 |**2026-12-09**|**CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction**|Jisang Han et.al.|[2612.15486](http://arxiv.org/abs/2612.15486)|null|
 |**2026-12-09**|**Conformal Uncertainty Calibration for 3D Gaussian Splatting**|Melis Ocal et.al.|[2612.15426](http://arxiv.org/abs/2612.15426)|null|
 |**2026-12-09**|**Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time**|Samuel Li et.al.|[2612.15409](http://arxiv.org/abs/2612.15409)|null|
