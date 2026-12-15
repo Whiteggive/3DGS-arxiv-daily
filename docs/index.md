@@ -9,6 +9,25 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**|Khiem Vuong et.al.|[2612.22924](http://arxiv.org/abs/2612.22924)|null|
+|**2026-12-14**|**HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining**|Yuhan Chen et.al.|[2612.22742](http://arxiv.org/abs/2612.22742)|null|
+|**2026-12-14**|**MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences**|Alessandro Verdiesen et.al.|[2612.22444](http://arxiv.org/abs/2612.22444)|null|
+|**2026-12-14**|**Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction**|Lei Yang et.al.|[2612.22443](http://arxiv.org/abs/2612.22443)|null|
+|**2026-12-14**|**DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting**|Mahtab Dahaghin et.al.|[2612.22321](http://arxiv.org/abs/2612.22321)|null|
+|**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300](http://arxiv.org/abs/2612.22300)|null|
+|**2026-12-14**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
+|**2026-12-14**|**RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination**|Qinghua Zhang et.al.|[2612.21736](http://arxiv.org/abs/2612.21736)|null|
+|**2026-12-14**|**GSIP-QA: Gaussian Structural Information Perception for No-Reference 3D Gaussian Splatting Quality Assessment**|Ruijie Sun et.al.|[2612.21627](http://arxiv.org/abs/2612.21627)|null|
+|**2026-12-14**|**RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction**|Geunju Baek et.al.|[2612.21626](http://arxiv.org/abs/2612.21626)|null|
+|**2026-12-14**|**Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes**|Yunqi Gao et.al.|[2612.21437](http://arxiv.org/abs/2612.21437)|null|
+|**2026-12-14**|**Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification**|Yusong Qin et.al.|[2612.21400](http://arxiv.org/abs/2612.21400)|null|
+|**2026-12-14**|**CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing**|Jian Xu et.al.|[2612.21286](http://arxiv.org/abs/2612.21286)|null|
+|**2026-12-14**|**SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation**|Badrinath Singhal et.al.|[2612.21270](http://arxiv.org/abs/2612.21270)|null|
+|**2026-12-12**|**Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR**|Eli Underwood et.al.|[2612.20292](http://arxiv.org/abs/2612.20292)|null|
+|**2026-12-12**|**IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity**|Yu Liu et.al.|[2612.20084](http://arxiv.org/abs/2612.20084)|null|
+|**2026-12-12**|**Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting**|Zhaopeng Ma et.al.|[2612.19778](http://arxiv.org/abs/2612.19778)|null|
+|**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636](http://arxiv.org/abs/2612.19636)|null|
+|**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Yueci Deng et.al.|[2612.18550](http://arxiv.org/abs/2612.18550)|null|
 |**2026-12-11**|**RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures**|Fengyi Chen et.al.|[2612.18343](http://arxiv.org/abs/2612.18343)|null|
 |**2026-12-11**|**PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting**|Longzan Luo et.al.|[2612.18148](http://arxiv.org/abs/2612.18148)|null|
 |**2026-12-11**|**Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting**|Kaimin Liao et.al.|[2612.18122](http://arxiv.org/abs/2612.18122)|null|
@@ -17,12 +36,12 @@ layout: default
 |**2026-12-11**|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh et.al.|[2612.17894](http://arxiv.org/abs/2612.17894)|null|
 |**2026-12-11**|**Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting**|Mahmoud Chick Zaouali et.al.|[2612.17828](http://arxiv.org/abs/2612.17828)|null|
 |**2026-12-10**|**Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval**|Honggyu An et.al.|[2612.17335](http://arxiv.org/abs/2612.17335)|null|
-|**2026-12-10**|**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**|Junwei He et.al.|[2612.17181](http://arxiv.org/abs/2612.17181)|null|
+|**2026-12-14**|**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**|Junwei He et.al.|[2612.17181](http://arxiv.org/abs/2612.17181)|null|
 |**2026-12-10**|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis et.al.|[2612.16999](http://arxiv.org/abs/2612.16999)|null|
 |**2026-12-10**|**MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing**|Bainian Liu et.al.|[2612.16948](http://arxiv.org/abs/2612.16948)|null|
-|**2026-12-10**|**SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes**|Bingzhi Fan et.al.|[2612.16913](http://arxiv.org/abs/2612.16913)|null|
+|**2026-12-14**|**SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes**|Bingzhi Fan et.al.|[2612.16913](http://arxiv.org/abs/2612.16913)|null|
 |**2026-12-10**|**TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video**|Guoqing Zheng et.al.|[2612.16838](http://arxiv.org/abs/2612.16838)|null|
-|**2026-12-10**|**Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting**|Peiqi Wang et.al.|[2612.16687](http://arxiv.org/abs/2612.16687)|null|
+|**2026-12-14**|**Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting**|Peiqi Wang et.al.|[2612.16687](http://arxiv.org/abs/2612.16687)|null|
 |**2026-12-10**|**LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction**|Kaiyu Guo et.al.|[2612.16541](http://arxiv.org/abs/2612.16541)|null|
 |**2026-12-10**|**WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors**|Zeyi Zheng et.al.|[2612.16406](http://arxiv.org/abs/2612.16406)|null|
 |**2026-12-10**|**SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images**|Hanhong Xu et.al.|[2612.16324](http://arxiv.org/abs/2612.16324)|null|
