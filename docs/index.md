@@ -2,13 +2,22 @@
 layout: default
 ---
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## 3DGS
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing**|Leo Keber et.al.|[2612.29054](http://arxiv.org/abs/2612.29054)|null|
+|**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009](http://arxiv.org/abs/2612.29009)|null|
+|**2026-12-17**|**Panode: World Exploration via Incremental Panoramic Node Generation**|Yajiao Xiong et.al.|[2612.28675](http://arxiv.org/abs/2612.28675)|null|
+|**2026-12-17**|**Graft: Scaling Gaussian Splatting Training through Gradient Factorization**|Sungju Kim et.al.|[2612.28181](http://arxiv.org/abs/2612.28181)|null|
+|**2026-12-17**|**RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig**|Vladislav Lomtev et.al.|[2612.27727](http://arxiv.org/abs/2612.27727)|null|
+|**2026-12-17**|**Pantin: Predicting 3D Articulations From Continuous Representations**|Louis Martinez et.al.|[2612.27679](http://arxiv.org/abs/2612.27679)|null|
+|**2026-12-16**|**Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission**|Dae Yeol Lee et.al.|[2612.27441](http://arxiv.org/abs/2612.27441)|null|
+|**2026-12-16**|**Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression**|Dae Yeol Lee et.al.|[2612.27421](http://arxiv.org/abs/2612.27421)|null|
+|**2026-12-16**|**MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds**|Qi Zhu et.al.|[2612.27264](http://arxiv.org/abs/2612.27264)|null|
 |**2026-12-16**|**GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging**|Utkarsh Verma et.al.|[2612.27041](http://arxiv.org/abs/2612.27041)|null|
 |**2026-12-16**|**Ω-GS: Learned Directional Culling for 3D Gaussian Splatting**|Ziqi Li et.al.|[2612.26984](http://arxiv.org/abs/2612.26984)|null|
 |**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|null|
@@ -22,7 +31,7 @@ layout: default
 |**2026-12-15**|**Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle**|Yuanbiao Cao et.al.|[2612.24753](http://arxiv.org/abs/2612.24753)|null|
 |**2026-12-15**|**PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields**|Jianan Zou et.al.|[2612.24706](http://arxiv.org/abs/2612.24706)|null|
 |**2026-12-15**|**RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation**|Shiyuan Yang et.al.|[2612.24555](http://arxiv.org/abs/2612.24555)|null|
-|**2026-12-15**|**Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition**|Xi Jiang et.al.|[2612.24290](http://arxiv.org/abs/2612.24290)|null|
+|**2026-12-17**|**Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition**|Xi Jiang et.al.|[2612.24290](http://arxiv.org/abs/2612.24290)|null|
 |**2026-12-15**|**NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation**|Mariia Gladkova et.al.|[2612.24126](http://arxiv.org/abs/2612.24126)|null|
 |**2026-12-15**|**ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations**|Yu Fan et.al.|[2612.24039](http://arxiv.org/abs/2612.24039)|null|
 |**2026-12-15**|**LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction**|Lin Chen et.al.|[2612.23870](http://arxiv.org/abs/2612.23870)|null|
@@ -39,7 +48,7 @@ layout: default
 |**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300](http://arxiv.org/abs/2612.22300)|null|
 |**2026-12-15**|**From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI**|Niklas Bubeck et.al.|[2612.22206](http://arxiv.org/abs/2612.22206)|null|
 |**2026-12-14**|**RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination**|Qinghua Zhang et.al.|[2612.21736](http://arxiv.org/abs/2612.21736)|null|
-|**2026-12-14**|**GSIP-QA: Gaussian Structural Information Perception for No-Reference 3D Gaussian Splatting Quality Assessment**|Ruijie Sun et.al.|[2612.21627](http://arxiv.org/abs/2612.21627)|null|
+|**2026-12-17**|**GSIP-QA: Gaussian Structural Information Perception for No-Reference 3D Gaussian Splatting Quality Assessment**|Ruijie Sun et.al.|[2612.21627](http://arxiv.org/abs/2612.21627)|null|
 |**2026-12-14**|**RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction**|Geunju Baek et.al.|[2612.21626](http://arxiv.org/abs/2612.21626)|null|
 |**2026-12-14**|**Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes**|Yunqi Gao et.al.|[2612.21437](http://arxiv.org/abs/2612.21437)|null|
 |**2026-12-14**|**Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification**|Yusong Qin et.al.|[2612.21400](http://arxiv.org/abs/2612.21400)|null|
