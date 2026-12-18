@@ -9,6 +9,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video**|Taoyu Wu et.al.|[2612.29123](http://arxiv.org/abs/2612.29123)|null|
 |**2026-12-17**|**SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing**|Leo Keber et.al.|[2612.29054](http://arxiv.org/abs/2612.29054)|null|
 |**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009](http://arxiv.org/abs/2612.29009)|null|
 |**2026-12-17**|**Panode: World Exploration via Incremental Panoramic Node Generation**|Yajiao Xiong et.al.|[2612.28675](http://arxiv.org/abs/2612.28675)|null|
