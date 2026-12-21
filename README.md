@@ -1,4 +1,4 @@
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,6 +12,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images**|Sunjae Jeong et.al.|[2612.30578](http://arxiv.org/abs/2612.30578)|null|
+|**2026-12-18**|**Higher Order Gaussian Splatting**|Finn M. Sherry et.al.|[2612.30342](http://arxiv.org/abs/2612.30342)|null|
+|**2026-12-18**|**VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting**|Zhang Chen et.al.|[2612.30187](http://arxiv.org/abs/2612.30187)|null|
+|**2026-12-18**|**Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering**|Guoxi Huang et.al.|[2612.30011](http://arxiv.org/abs/2612.30011)|null|
+|**2026-12-18**|**C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind**|Tuan Duc Ngo et.al.|[2612.29812](http://arxiv.org/abs/2612.29812)|null|
+|**2026-12-17**|**ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation**|Remy Sabathier et.al.|[2612.29558](http://arxiv.org/abs/2612.29558)|null|
+|**2026-12-17**|**InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training**|Jongyoon Kim et.al.|[2612.29510](http://arxiv.org/abs/2612.29510)|null|
 |**2026-12-17**|**EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video**|Taoyu Wu et.al.|[2612.29123](http://arxiv.org/abs/2612.29123)|null|
 |**2026-12-17**|**SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing**|Leo Keber et.al.|[2612.29054](http://arxiv.org/abs/2612.29054)|null|
 |**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009](http://arxiv.org/abs/2612.29009)|null|
@@ -3712,7 +3719,7 @@
 |**2023-08-08**|**3D Gaussian Splatting for Real-Time Radiance Field Rendering**|Bernhard Kerbl et.al.|[2308.04079](http://arxiv.org/abs/2308.04079)|**[link](https://github.com/graphdeco-inria/gaussian-splatting)**|
 |**2023-11-30**|**Control4D: Efficient 4D Portrait Editing with Text**|Ruizhi Shao et.al.|[2305.20082](http://arxiv.org/abs/2305.20082)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
