@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,6 +12,34 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Martel: A Persistent 3D World Generator**| Martel Team et.al.|[2612.35454](http://arxiv.org/abs/2612.35454)|null|
+|**2026-12-21**|**CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting**|Hao Feng et.al.|[2612.35100](http://arxiv.org/abs/2612.35100)|null|
+|**2026-12-21**|**DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting**|Annamalai Lakshmanan et.al.|[2612.34987](http://arxiv.org/abs/2612.34987)|null|
+|**2026-12-21**|**Latent Bridge Trajectory Distillation for 3D Super-Resolution**|Zhe Xiao et.al.|[2612.34705](http://arxiv.org/abs/2612.34705)|null|
+|**2026-12-21**|**SampleSplat: Efficient Feed-Forward 3D Gaussian Splatting via Scene-Aware Spatial Sampling**|Ruishu Zhu et.al.|[2612.34595](http://arxiv.org/abs/2612.34595)|null|
+|**2026-12-21**|**PriorGuard-GS: Continuous Prior Guidance for Sparse-View Reconstruction**|Bate Li et.al.|[2612.34582](http://arxiv.org/abs/2612.34582)|null|
+|**2026-12-21**|**NeuralCut: Data-Free Learning of Neural Reduced-Order Cut Simulation**|Yuanhang Lei et.al.|[2612.34570](http://arxiv.org/abs/2612.34570)|null|
+|**2026-12-21**|**PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport**|Minchao Jiang et.al.|[2612.34562](http://arxiv.org/abs/2612.34562)|null|
+|**2026-12-21**|**3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes**|Jingjiao You et.al.|[2612.34372](http://arxiv.org/abs/2612.34372)|null|
+|**2026-12-21**|**HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM**|Xuanwei An et.al.|[2612.34292](http://arxiv.org/abs/2612.34292)|null|
+|**2026-12-21**|**The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian**|Jinwoo Lee et.al.|[2612.33904](http://arxiv.org/abs/2612.33904)|null|
+|**2026-12-21**|**Progressive 4D Gaussian Splatting for Dynamic Scene Rendering**|Jiacong Chen et.al.|[2612.33815](http://arxiv.org/abs/2612.33815)|null|
+|**2026-12-20**|**MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera**|Qing Cheng et.al.|[2612.33696](http://arxiv.org/abs/2612.33696)|null|
+|**2026-12-20**|**OmniCone: Beyond Dense Depth with Compact Panoramic Geometry for Lightweight Omnidirectional Autonomous Flight**|Jianping Li et.al.|[2612.33360](http://arxiv.org/abs/2612.33360)|null|
+|**2026-12-20**|**VDGS: Improving Fidelity in Fast 3D Gaussian Splatting Training via Virtual Densification**|Xiaobin Deng et.al.|[2612.33250](http://arxiv.org/abs/2612.33250)|null|
+|**2026-12-20**|**Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation**|RenJie Shen et.al.|[2612.32879](http://arxiv.org/abs/2612.32879)|null|
+|**2026-12-20**|**On-Demand Feed-Forward 4D Gaussian Splatting**|Ruxiao Duan et.al.|[2612.32778](http://arxiv.org/abs/2612.32778)|null|
+|**2026-12-16**|**GaugeLock-GS: Certifying and Pricing Geometric Tolerances in Gaussian Splatting**|Fariborz Taherkhani et.al.|[2612.32745](http://arxiv.org/abs/2612.32745)|null|
+|**2026-12-20**|**Beyond the Captured Views: Angular Coverage and Regularization in Per-Texel Spherical Harmonic Textures**|Danyal Sarfraz et.al.|[2612.32675](http://arxiv.org/abs/2612.32675)|null|
+|**2026-12-19**|**HyperSense-GS: Sensor Aware Spectral-Angular Gaussian Splatting for Hyperspectral Novel View Synthesis**|Christopher Thirgood et.al.|[2612.32626](http://arxiv.org/abs/2612.32626)|null|
+|**2026-12-19**|**Caladan: Multimodal 3D World Generation**|Amogh Joshi et.al.|[2612.32502](http://arxiv.org/abs/2612.32502)|null|
+|**2026-12-19**|**Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression**|Simo Zhu et.al.|[2612.32499](http://arxiv.org/abs/2612.32499)|null|
+|**2026-12-19**|**HO4RT: Entity-Aware 4D Reconstruction of Egocentric Hand-Object Interactions**|Liang Guo et.al.|[2612.32264](http://arxiv.org/abs/2612.32264)|null|
+|**2026-12-19**|**GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization**|Difu Tan et.al.|[2612.32084](http://arxiv.org/abs/2612.32084)|null|
+|**2026-12-19**|**GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On**|Xiangyu Mu et.al.|[2612.31930](http://arxiv.org/abs/2612.31930)|null|
+|**2026-12-19**|**R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification**|Ruihao Chen et.al.|[2612.31838](http://arxiv.org/abs/2612.31838)|null|
+|**2026-12-19**|**4DSplatTracker: Self-Supervised Image-Conditioned 4D Gaussian Splatting for Behavioral Tracking of Freely Moving Animals**|Kyung Chul Lee et.al.|[2612.31825](http://arxiv.org/abs/2612.31825)|null|
+|**2026-12-18**|**Foveated Radar-Camera Fusion for Long-Range Object Detection**|David G. Shatwell et.al.|[2612.31747](http://arxiv.org/abs/2612.31747)|null|
 |**2026-12-18**|**UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images**|Sunjae Jeong et.al.|[2612.30578](http://arxiv.org/abs/2612.30578)|null|
 |**2026-12-18**|**Higher Order Gaussian Splatting**|Finn M. Sherry et.al.|[2612.30342](http://arxiv.org/abs/2612.30342)|null|
 |**2026-12-18**|**VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting**|Zhang Chen et.al.|[2612.30187](http://arxiv.org/abs/2612.30187)|null|
@@ -3719,7 +3747,7 @@
 |**2023-08-08**|**3D Gaussian Splatting for Real-Time Radiance Field Rendering**|Bernhard Kerbl et.al.|[2308.04079](http://arxiv.org/abs/2308.04079)|**[link](https://github.com/graphdeco-inria/gaussian-splatting)**|
 |**2023-11-30**|**Control4D: Efficient 4D Portrait Editing with Text**|Ruizhi Shao et.al.|[2305.20082](http://arxiv.org/abs/2305.20082)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
