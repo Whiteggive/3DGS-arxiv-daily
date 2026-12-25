@@ -2,13 +2,24 @@
 layout: default
 ---
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## 3DGS
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[2612.41358](http://arxiv.org/abs/2612.41358)|null|
+|**2026-12-24**|**C $^3$ Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting**|Jiazhen Dong et.al.|[2612.41138](http://arxiv.org/abs/2612.41138)|null|
+|**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|null|
+|**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950](http://arxiv.org/abs/2612.40950)|null|
+|**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Wenzhi He et.al.|[2612.40948](http://arxiv.org/abs/2612.40948)|null|
+|**2026-12-24**|**Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery**|Wanyun Li et.al.|[2612.40864](http://arxiv.org/abs/2612.40864)|null|
+|**2026-12-24**|**Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction**|Stanley Edward et.al.|[2612.40857](http://arxiv.org/abs/2612.40857)|null|
+|**2026-12-24**|**Compact and Unified Feed-Forward 4D Gaussian Splatting**|Minseo Lee et.al.|[2612.40687](http://arxiv.org/abs/2612.40687)|null|
+|**2026-12-24**|**Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging**|Adam Betis et.al.|[2612.40637](http://arxiv.org/abs/2612.40637)|null|
+|**2026-12-24**|**Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes**|Jianyu Wang et.al.|[2612.40339](http://arxiv.org/abs/2612.40339)|null|
+|**2026-12-23**|**SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction**|Changbai Li et.al.|[2612.39900](http://arxiv.org/abs/2612.39900)|null|
 |**2026-12-23**|**WorldVerse: Any Views To Compose, One World To Traverse**|Yuxue Yang et.al.|[2612.39578](http://arxiv.org/abs/2612.39578)|null|
 |**2026-12-23**|**EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS**|Florian Hahlbohm et.al.|[2612.39566](http://arxiv.org/abs/2612.39566)|null|
 |**2026-12-23**|**S $^3$ C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes**|Kang Du et.al.|[2612.39461](http://arxiv.org/abs/2612.39461)|null|
