@@ -48,7 +48,7 @@
 |**2026-12-23**|**Neuro4D: Neuromorphic Event-Guided Feed-Forward Dense 4D Reconstruction from RGB Videos**|Dulanga Weerakoon et.al.|[2612.36604](http://arxiv.org/abs/2612.36604)|null|
 |**2026-12-23**|**RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?**|Jinghang Li et.al.|[2612.36406](http://arxiv.org/abs/2612.36406)|null|
 |**2026-12-21**|**StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection**|Matthew Strong et.al.|[2612.35960](http://arxiv.org/abs/2612.35960)|null|
-|**2026-12-21**|**Martel: A Persistent 3D World Generator**|Martel Team et.al.|[2612.35454](http://arxiv.org/abs/2612.35454)|null|
+|**2026-12-21**|**Martel: A Persistent 3D World Generator**| Martel Team et.al.|[2612.35454](http://arxiv.org/abs/2612.35454)|null|
 |**2026-12-21**|**CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting**|Hao Feng et.al.|[2612.35100](http://arxiv.org/abs/2612.35100)|null|
 |**2026-12-21**|**DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting**|Annamalai Lakshmanan et.al.|[2612.34987](http://arxiv.org/abs/2612.34987)|null|
 |**2026-12-21**|**Latent Bridge Trajectory Distillation for 3D Super-Resolution**|Zhe Xiao et.al.|[2612.34705](http://arxiv.org/abs/2612.34705)|null|
