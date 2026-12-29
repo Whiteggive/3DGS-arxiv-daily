@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,14 +12,35 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-27**|**Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction**|Artem Merinov et.al.|[2612.44019](http://arxiv.org/abs/2612.44019)|null|
+|**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588](http://arxiv.org/abs/2612.43588)|null|
+|**2026-12-27**|**Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction**|Guangli Hu et.al.|[2612.43412](http://arxiv.org/abs/2612.43412)|null|
+|**2026-12-23**|**COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding**|Wei Deng et.al.|[2612.43200](http://arxiv.org/abs/2612.43200)|null|
+|**2026-12-26**|**OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation**|Shizheng Zhou et.al.|[2612.42952](http://arxiv.org/abs/2612.42952)|null|
+|**2026-12-26**|**RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion**|Mu-Ruei Tseng et.al.|[2612.42936](http://arxiv.org/abs/2612.42936)|null|
+|**2026-12-26**|**How Small a Change Can We Trust in the Dark? Differential Gaussian Splatting for Deformation Monitoring**|Shaoqiu Lyu et.al.|[2612.42733](http://arxiv.org/abs/2612.42733)|null|
+|**2026-12-26**|**TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields**|Mohammad Ali Moghimi et.al.|[2612.42674](http://arxiv.org/abs/2612.42674)|null|
+|**2026-12-26**|**Learning Dynamic Channel Knowledge Maps with Real-Time Rendering and Uncertainty Awareness**|Kequan Zhou et.al.|[2612.42669](http://arxiv.org/abs/2612.42669)|null|
+|**2026-12-26**|**Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields**|Victor Rong et.al.|[2612.42598](http://arxiv.org/abs/2612.42598)|null|
+|**2026-12-26**|**MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression**|Mehrdad Teratani et.al.|[2612.42563](http://arxiv.org/abs/2612.42563)|null|
+|**2026-12-25**|**AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes**|Yuxiang Zhong et.al.|[2612.42302](http://arxiv.org/abs/2612.42302)|null|
+|**2026-12-25**|**TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**|Yuning Gong et.al.|[2612.42213](http://arxiv.org/abs/2612.42213)|null|
+|**2026-12-25**|**Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning**|Yudian Wang et.al.|[2612.42206](http://arxiv.org/abs/2612.42206)|null|
+|**2026-12-25**|**AGE: Agentic Gaussian Editing in 3D Scenarios**|Hao Qin et.al.|[2612.42191](http://arxiv.org/abs/2612.42191)|null|
+|**2026-12-25**|**Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting**|Joan Bernaus Casadesús et.al.|[2612.42018](http://arxiv.org/abs/2612.42018)|null|
+|**2026-12-25**|**CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video**|Zhenyong Wei et.al.|[2612.41988](http://arxiv.org/abs/2612.41988)|null|
+|**2026-12-25**|**ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting**|Xu Wang et.al.|[2612.41929](http://arxiv.org/abs/2612.41929)|null|
+|**2026-12-25**|**WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids**|Lingjun Zhao et.al.|[2612.41737](http://arxiv.org/abs/2612.41737)|null|
+|**2026-12-25**|**PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction**|Yixuan Han et.al.|[2612.41679](http://arxiv.org/abs/2612.41679)|null|
+|**2026-12-25**|**GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video**|Guangli Hu et.al.|[2612.41651](http://arxiv.org/abs/2612.41651)|null|
 |**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[2612.41358](http://arxiv.org/abs/2612.41358)|null|
 |**2026-12-24**|**C $^3$ Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting**|Jiazhen Dong et.al.|[2612.41138](http://arxiv.org/abs/2612.41138)|null|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|null|
 |**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950](http://arxiv.org/abs/2612.40950)|null|
 |**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Wenzhi He et.al.|[2612.40948](http://arxiv.org/abs/2612.40948)|null|
-|**2026-12-24**|**Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery**|Wanyun Li et.al.|[2612.40864](http://arxiv.org/abs/2612.40864)|null|
-|**2026-12-24**|**Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction**|Stanley Edward et.al.|[2612.40857](http://arxiv.org/abs/2612.40857)|null|
-|**2026-12-24**|**Compact and Unified Feed-Forward 4D Gaussian Splatting**|Minseo Lee et.al.|[2612.40687](http://arxiv.org/abs/2612.40687)|null|
+|**2026-12-28**|**Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery**|Wanyun Li et.al.|[2612.40864](http://arxiv.org/abs/2612.40864)|null|
+|**2026-12-26**|**Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction**|Stanley Edward et.al.|[2612.40857](http://arxiv.org/abs/2612.40857)|null|
+|**2026-12-26**|**Compact and Unified Feed-Forward 4D Gaussian Splatting**|Minseo Lee et.al.|[2612.40687](http://arxiv.org/abs/2612.40687)|null|
 |**2026-12-24**|**Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging**|Adam Betis et.al.|[2612.40637](http://arxiv.org/abs/2612.40637)|null|
 |**2026-12-24**|**Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes**|Jianyu Wang et.al.|[2612.40339](http://arxiv.org/abs/2612.40339)|null|
 |**2026-12-23**|**SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction**|Changbai Li et.al.|[2612.39900](http://arxiv.org/abs/2612.39900)|null|
@@ -3783,7 +3804,7 @@
 |**2023-08-08**|**3D Gaussian Splatting for Real-Time Radiance Field Rendering**|Bernhard Kerbl et.al.|[2308.04079](http://arxiv.org/abs/2308.04079)|**[link](https://github.com/graphdeco-inria/gaussian-splatting)**|
 |**2023-11-30**|**Control4D: Efficient 4D Portrait Editing with Text**|Ruizhi Shao et.al.|[2305.20082](http://arxiv.org/abs/2305.20082)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
