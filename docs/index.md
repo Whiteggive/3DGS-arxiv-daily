@@ -2,13 +2,18 @@
 layout: default
 ---
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## 3DGS
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Imagine a World with an Evolving Panoramic Memory**|Sibo Wu et.al.|[2612.47188](http://arxiv.org/abs/2612.47188)|null|
+|**2026-12-29**|**4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics**|Kaiwen Wang et.al.|[2612.47094](http://arxiv.org/abs/2612.47094)|null|
+|**2026-12-29**|**Cross-Frequency Bidirectional Neural Radio-Frequency Radiance Field**|Jiani Wu et.al.|[2612.46219](http://arxiv.org/abs/2612.46219)|null|
+|**2026-12-29**|**Vernier3D: Beyond Human-Centric 3D Segmentation Toward Agent-Centric 3D Metrology**|Wentao Sun et.al.|[2612.45964](http://arxiv.org/abs/2612.45964)|null|
+|**2026-12-29**|**SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing**|Zhenzhong Cao et.al.|[2612.45777](http://arxiv.org/abs/2612.45777)|null|
 |**2026-12-28**|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Vinayak Gupta et.al.|[2612.45341](http://arxiv.org/abs/2612.45341)|null|
 |**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186](http://arxiv.org/abs/2612.45186)|null|
 |**2026-12-28**|**SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds**|Luis Denninger et.al.|[2612.45159](http://arxiv.org/abs/2612.45159)|null|
@@ -30,7 +35,7 @@ layout: default
 |**2026-12-26**|**MERIT-GS: Measured Rate Allocation over Importance Tiers for Post-Training 3D Gaussian Splatting Compression**|Mehrdad Teratani et.al.|[2612.42563](http://arxiv.org/abs/2612.42563)|null|
 |**2026-12-25**|**AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes**|Yuxiang Zhong et.al.|[2612.42302](http://arxiv.org/abs/2612.42302)|null|
 |**2026-12-25**|**TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**|Yuning Gong et.al.|[2612.42213](http://arxiv.org/abs/2612.42213)|null|
-|**2026-12-25**|**Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning**|Yudian Wang et.al.|[2612.42206](http://arxiv.org/abs/2612.42206)|null|
+|**2026-12-29**|**Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning**|Yudian Wang et.al.|[2612.42206](http://arxiv.org/abs/2612.42206)|null|
 |**2026-12-25**|**AGE: Agentic Gaussian Editing in 3D Scenarios**|Hao Qin et.al.|[2612.42191](http://arxiv.org/abs/2612.42191)|null|
 |**2026-12-25**|**Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting**|Joan Bernaus Casadesús et.al.|[2612.42018](http://arxiv.org/abs/2612.42018)|null|
 |**2026-12-25**|**CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video**|Zhenyong Wei et.al.|[2612.41988](http://arxiv.org/abs/2612.41988)|null|
