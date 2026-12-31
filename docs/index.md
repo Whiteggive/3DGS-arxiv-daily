@@ -2,15 +2,29 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## 3DGS
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks**|Jhojan Asdrubal Orozco Mompotes et.al.|[2612.49141](http://arxiv.org/abs/2612.49141)|null|
+|**2026-12-30**|**CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction**|Fance Wei et.al.|[2612.48844](http://arxiv.org/abs/2612.48844)|null|
+|**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](http://arxiv.org/abs/2612.48734)|null|
+|**2026-12-30**|**Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting**|Yang Chen et.al.|[2612.48688](http://arxiv.org/abs/2612.48688)|null|
+|**2026-12-30**|**GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement**|Siming Li et.al.|[2612.48566](http://arxiv.org/abs/2612.48566)|null|
+|**2026-12-30**|**DriveWeave: Feed-Forward Dynamic Scene Geometry for Autonomous Driving**|Jiyang Xu et.al.|[2612.48186](http://arxiv.org/abs/2612.48186)|null|
+|**2026-12-30**|**ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting**|Jinqian Yang et.al.|[2612.48076](http://arxiv.org/abs/2612.48076)|null|
+|**2026-12-30**|**Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images**|Duy-Khanh Ngo et.al.|[2612.47945](http://arxiv.org/abs/2612.47945)|null|
+|**2026-12-30**|**HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting**|Yidan Fan et.al.|[2612.47900](http://arxiv.org/abs/2612.47900)|null|
+|**2026-12-30**|**Self-Supervised Object-Centric Cross-View Reasoning from a Single Image**|SeungHyup Baek et.al.|[2612.47774](http://arxiv.org/abs/2612.47774)|null|
+|**2026-12-30**|**MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting**|Chao He et.al.|[2612.47768](http://arxiv.org/abs/2612.47768)|null|
+|**2026-12-30**|**Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting**|Yifan Liu et.al.|[2612.47729](http://arxiv.org/abs/2612.47729)|null|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](http://arxiv.org/abs/2612.47553)|null|
+|**2026-12-29**|**WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting**|Weiying Chen et.al.|[2612.47329](http://arxiv.org/abs/2612.47329)|null|
 |**2026-12-29**|**Imagine a World with an Evolving Panoramic Memory**|Sibo Wu et.al.|[2612.47188](http://arxiv.org/abs/2612.47188)|null|
-|**2026-12-29**|**4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics**|Kaiwen Wang et.al.|[2612.47094](http://arxiv.org/abs/2612.47094)|null|
+|**2026-12-30**|**4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics**|Kaiwen Wang et.al.|[2612.47094](http://arxiv.org/abs/2612.47094)|null|
 |**2026-12-29**|**Cross-Frequency Bidirectional Neural Radio-Frequency Radiance Field**|Jiani Wu et.al.|[2612.46219](http://arxiv.org/abs/2612.46219)|null|
 |**2026-12-29**|**Vernier3D: Beyond Human-Centric 3D Segmentation Toward Agent-Centric 3D Metrology**|Wentao Sun et.al.|[2612.45964](http://arxiv.org/abs/2612.45964)|null|
 |**2026-12-29**|**SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing**|Zhenzhong Cao et.al.|[2612.45777](http://arxiv.org/abs/2612.45777)|null|
@@ -20,7 +34,7 @@ layout: default
 |**2026-12-28**|**SemChartGS: Semantic Chart-Conditioned Reconstruction of Textured Mesh Assets from Gaussian Splatting**|Junyi Zhang et.al.|[2612.44729](http://arxiv.org/abs/2612.44729)|null|
 |**2026-12-28**|**PanoFix: Scaffold-Conditioned Restoration for Poisson-Rendered Panoramas**|Yuntian Wang et.al.|[2612.44574](http://arxiv.org/abs/2612.44574)|null|
 |**2026-12-28**|**TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting**|Stefan Schulz et.al.|[2612.44502](http://arxiv.org/abs/2612.44502)|null|
-|**2026-12-28**|**Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields**|Kohsuke Ide et.al.|[2612.44466](http://arxiv.org/abs/2612.44466)|null|
+|**2026-12-30**|**Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields**|Kohsuke Ide et.al.|[2612.44466](http://arxiv.org/abs/2612.44466)|null|
 |**2026-12-28**|**Native Spatio-temporal 4D Variational AutoEncoder**|Lihe Ding et.al.|[2612.44283](http://arxiv.org/abs/2612.44283)|null|
 |**2026-12-27**|**Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction**|Artem Merinov et.al.|[2612.44019](http://arxiv.org/abs/2612.44019)|null|
 |**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588](http://arxiv.org/abs/2612.43588)|null|
