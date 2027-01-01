@@ -1,4 +1,4 @@
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -12,6 +12,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins**|Gyeongrak Choe et.al.|[2612.51199](http://arxiv.org/abs/2612.51199)|null|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Jiahua Dong et.al.|[2612.51197](http://arxiv.org/abs/2612.51197)|null|
+|**2026-12-31**|**CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting**|Cosmin Bararu et.al.|[2612.51075](http://arxiv.org/abs/2612.51075)|null|
+|**2026-12-31**|**PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting**|Cosmin Bararu et.al.|[2612.51054](http://arxiv.org/abs/2612.51054)|null|
+|**2026-12-31**|**Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping**|Junlin Dai et.al.|[2612.49609](http://arxiv.org/abs/2612.49609)|null|
 |**2026-12-30**|**Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks**|Jhojan Asdrubal Orozco Mompotes et.al.|[2612.49141](http://arxiv.org/abs/2612.49141)|null|
 |**2026-12-30**|**CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction**|Fance Wei et.al.|[2612.48844](http://arxiv.org/abs/2612.48844)|null|
 |**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](http://arxiv.org/abs/2612.48734)|null|
@@ -41,7 +46,7 @@
 |**2026-12-28**|**Native Spatio-temporal 4D Variational AutoEncoder**|Lihe Ding et.al.|[2612.44283](http://arxiv.org/abs/2612.44283)|null|
 |**2026-12-27**|**Layer-Based Gaussian Splatting with 3D Error Guidance for Sparse-View CT Reconstruction**|Artem Merinov et.al.|[2612.44019](http://arxiv.org/abs/2612.44019)|null|
 |**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588](http://arxiv.org/abs/2612.43588)|null|
-|**2026-12-27**|**Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction**|Guangli Hu et.al.|[2612.43412](http://arxiv.org/abs/2612.43412)|null|
+|**2026-12-31**|**Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction**|Guangli Hu et.al.|[2612.43412](http://arxiv.org/abs/2612.43412)|null|
 |**2026-12-23**|**COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding**|Wei Deng et.al.|[2612.43200](http://arxiv.org/abs/2612.43200)|null|
 |**2026-12-26**|**OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation**|Shizheng Zhou et.al.|[2612.42952](http://arxiv.org/abs/2612.42952)|null|
 |**2026-12-26**|**RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion**|Mu-Ruei Tseng et.al.|[2612.42936](http://arxiv.org/abs/2612.42936)|null|
@@ -3831,7 +3836,7 @@
 |**2023-08-08**|**3D Gaussian Splatting for Real-Time Radiance Field Rendering**|Bernhard Kerbl et.al.|[2308.04079](http://arxiv.org/abs/2308.04079)|**[link](https://github.com/graphdeco-inria/gaussian-splatting)**|
 |**2023-11-30**|**Control4D: Efficient 4D Portrait Editing with Text**|Ruizhi Shao et.al.|[2305.20082](http://arxiv.org/abs/2305.20082)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
